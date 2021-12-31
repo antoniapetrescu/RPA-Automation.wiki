@@ -257,7 +257,5 @@ f.	Type “EmailAddressRow.ToString” in the **To** field.
 
 ## Feedback and questions
 
-* If you want to check the UiPath automation specific to this user guide, you can request it at antonia7petrescu@gmail.com. 
-
-* Last, but not least, if you have questions or feedback on this mini UiPath Studio User Guide, drop me a note at antonia.petrescu7@gmail.com. You can also consult the full UiPath Studio documentation on https://docs.uipath.com/. 
+* If you have questions or feedback on this mini UiPath Studio User Guide, drop me a note at antonia.petrescu7@gmail.com. You can also consult the full UiPath Studio documentation on https://docs.uipath.com/. 
 
